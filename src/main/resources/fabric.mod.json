@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "jarvis",
+  "version": "${version}",
+  "name": "Jarvis",
+  "description": "Hold a key, talk, and a Gemini-powered assistant answers in chat. Client-side only.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.jarvis.JarvisMod"]
+  },
+  "mixins": [
+    { "config": "jarvis.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
